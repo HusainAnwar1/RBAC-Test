@@ -1,0 +1,5 @@
+{
+  "name": "Enterprise RBAC Manager",
+  "description": "A comprehensive role-based access control tool for managing users, groups, roles, and application access across the enterprise.",
+  "requestFramePermissions": []
+}
